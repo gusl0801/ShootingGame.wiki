@@ -1,1 +1,1 @@
-Welcome to the ShootingGame wiki!
+작업 진행 하면서 코드 변경된 내용이 있다면 이곳에 간단하게 정리
